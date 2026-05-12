@@ -1,0 +1,42 @@
+Progetto 5
+Dati: “Weather_houston” 
+Obiettivo: creare report in pdf come in descrizione.
+Operazioni: importare i dataset in SAS. Creare un dataset chiamato “Weather” che contenga le seguenti informazioni:
+
+
+STATION: codice identificativo della stazione meteo 
+CITY: assegna il valore “Houston” a tutti i record nel dataset
+DATE: riporta la data in cui sono state rilevate le condizioni meteo; formattare la data in questo modo: 01-01-17
+MONTH: riporta il mese in cui sono state rilevate le condizioni meteo
+DAILYRAIN: variabile che riporta la quantità di pioggia per ogni giorno in pollici
+AVGWIND: variabile che descrive la velocità media del vento 
+TEMPMIN: temperatura minima in Fahrenheit
+TEMPMAX: temperatura massima in Fahrenheit
+MIN_CELSIUS: riportare la temperatura minima da Fahrenheit a Celsius, usando la seguente formula: C°=  59F°-32
+MAX_CELSIUS: fare lo stesso per la temperatura massima.
+RANGE: concatenare MIN CELSIUS e MAX CELSIUS, separate da un trattino “-“.
+MEAN_TEMP: calcolare la temperatura media tra MIN CELSIUS e MAX CELSIUS.
+
+
+Creare un report con le variabili sopra elencate. Riportare anche un titolo e un sottotitolo a piacere.
+
+
+Ordinare il dataset in ordine decrescente per la variabile DAILYRAIN, dai giorni più piovosi ai più sereni. Riportare in output i 3 giorni più piovosi in colonna, con la seguente nota al report: “3 most rainy days of 2017”.
+
+
+Creare una tabella che sintetizzi mean, min, max, sd, n della variabile MEAN_TEMP.
+
+
+Quale mese presenta le temperature maggiori? Quale mese ha quelle minori?
+
+
+Creare un report che presenti la quantità di pioggia per ciascun mese, ottenuta come somma della variabile DAILYRAIN:
+
+
+Month
+Monthly rain
+1
+6.1
+2
+…
+
